@@ -4,68 +4,93 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cais Investimentos | Fale com um especialista</title>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@300,301,400,401,500,501,600,601,700,701&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#0f1b32;
-    --navy-2:#16233f;
-    --gold:#c9a227;
-    --gold-light:#e6c657;
-    --text:#1c2438;
-    --muted:#6b7280;
-    --bg:#f4f5f7;
-    --white:#ffffff;
+    --azul-profundo:#081421;
+    --azul-marinho:#002b49;
+    --azul-corporativo:#003b5c;
+    --azul-medio:#346f93;
+    --azul-ceu:#7ba7bc;
+    --ouro-suave:#d9bd7e;
+    --branco:#fcfcfc;
+    --preto:#0b0b0c;
   }
   *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
   body{
-    margin:0;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    background:var(--bg);
-    color:var(--text);
+    font-family:'General Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background:var(--azul-profundo);
+    color:var(--branco);
+    position:relative;
+    overflow-x:hidden;
+    min-height:100vh;
   }
-  .topbar{
-    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);
-    padding:22px 20px;
-    text-align:center;
+  .watermark{
+    position:absolute;
+    top:-120px;
+    right:-160px;
+    width:560px;
+    height:560px;
+    opacity:0.05;
+    pointer-events:none;
+    z-index:0;
   }
-  .topbar .brand{
-    color:var(--gold-light);
-    font-size:20px;
-    font-weight:700;
-    letter-spacing:2px;
-    text-transform:uppercase;
-  }
-  .topbar .brand span{color:#ffffff;font-weight:300;}
-  .hero{
+  .page{
+    position:relative;
+    z-index:1;
     max-width:520px;
     margin:0 auto;
-    padding:32px 20px 8px;
+    padding:48px 24px 64px;
+  }
+  .logo{
+    display:block;
+    height:34px;
+    width:auto;
+    margin:0 auto 40px;
+  }
+  .kicker{
     text-align:center;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:12px;
+    font-weight:500;
+    color:var(--ouro-suave);
+    margin:0 0 14px;
   }
-  .hero h1{
-    font-size:24px;
+  h1{
+    text-align:center;
+    font-size:28px;
     line-height:1.35;
-    margin:0 0 10px;
-    color:var(--navy);
+    font-weight:600;
+    margin:0 0 14px;
+    color:var(--branco);
   }
-  .hero p{
-    color:var(--muted);
+  h1 .accent{
+    font-style:italic;
+    font-weight:300;
+    color:var(--ouro-suave);
+  }
+  .sub{
+    text-align:center;
     font-size:15px;
-    line-height:1.5;
-    margin:0;
+    line-height:1.6;
+    color:var(--azul-ceu);
+    margin:0 0 36px;
+    font-weight:400;
   }
   .card{
-    max-width:480px;
-    margin:24px auto 48px;
-    background:var(--white);
+    background:var(--branco);
     border-radius:16px;
-    padding:28px 24px 32px;
-    box-shadow:0 10px 30px rgba(15,27,50,0.08);
+    padding:30px 24px 34px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.35);
   }
   label{
     display:block;
     font-size:13px;
     font-weight:600;
-    color:var(--navy);
+    color:var(--azul-profundo);
     margin:0 0 6px;
   }
   .field{margin-bottom:18px;}
@@ -78,20 +103,20 @@
     border:1.5px solid #e2e4e9;
     border-radius:10px;
     font-size:15px;
-    color:var(--text);
+    color:var(--preto);
     background:#fbfbfc;
     transition:border-color .15s ease;
     font-family:inherit;
   }
   input:focus, select:focus{
     outline:none;
-    border-color:var(--gold);
+    border-color:var(--ouro-suave);
     background:#fff;
   }
   select{
     appearance:none;
     -webkit-appearance:none;
-    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='9'><path d='M1 1l6 6 6-6' stroke='%236b7280' stroke-width='2' fill='none' fill-rule='evenodd'/></svg>");
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='9'><path d='M1 1l6 6 6-6' stroke='%23346f93' stroke-width='2' fill='none' fill-rule='evenodd'/></svg>");
     background-repeat:no-repeat;
     background-position:right 14px center;
     padding-right:36px;
@@ -100,84 +125,86 @@
     width:100%;
     padding:15px;
     margin-top:6px;
-    background:var(--gold);
-    color:var(--navy);
+    background:var(--ouro-suave);
+    color:var(--azul-profundo);
     border:none;
     border-radius:10px;
     font-size:16px;
-    font-weight:700;
+    font-weight:600;
     cursor:pointer;
+    font-family:inherit;
     transition:background .15s ease, transform .05s ease;
   }
-  .submit-btn:hover{background:var(--gold-light);}
+  .submit-btn:hover{background:#e6cc94;}
   .submit-btn:active{transform:scale(0.99);}
   .fine-print{
     max-width:480px;
-    margin:0 auto 40px;
-    padding:0 24px;
+    margin:24px auto 0;
+    padding:0 12px;
     text-align:center;
-    color:var(--muted);
+    color:var(--azul-ceu);
     font-size:12px;
     line-height:1.6;
+    opacity:0.85;
   }
-  .fine-print a{color:var(--navy);}
 </style>
 </head>
 <body>
 
-  <div class="topbar">
-    <div class="brand">CAIS <span>INVESTIMENTOS</span></div>
-  </div>
+  <img class="watermark" src="assets/cais-icon.png" alt="">
 
-  <div class="hero">
-    <h1>Vamos entender melhor o seu momento financeiro</h1>
-    <p>Preencha seus dados abaixo e um especialista da Cais Investimentos entra em contato com você.</p>
-  </div>
+  <div class="page">
+    <img class="logo" src="assets/cais-logo-white.png" alt="Cais Investimentos">
 
-  <div class="card">
-    <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Das000006BB37" method="POST">
+    <div class="kicker">Assessoria financeira personalizada</div>
+    <h1>Seu próximo passo começa <span class="accent">com direção</span></h1>
+    <p class="sub">Preencha seus dados e um especialista da Cais Investimentos entra em contato para entender seus objetivos.</p>
 
-      <input type="hidden" name="oid" value="00Das000006BB37">
-      <input type="hidden" name="retURL" value="https://grupocais.github.io/fale-com-a-cais/obrigado/">
-      <input type="hidden" id="lead_source" name="lead_source" value="Web">
+    <div class="card">
+      <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Das000006BB37" method="POST">
 
-      <div class="field">
-        <label for="last_name">Nome completo</label>
-        <input id="last_name" maxlength="80" name="last_name" size="20" type="text" required placeholder="Seu nome">
-      </div>
+        <input type="hidden" name="oid" value="00Das000006BB37">
+        <input type="hidden" name="retURL" value="https://grupocais.github.io/fale-com-a-cais/obrigado/">
+        <input type="hidden" id="lead_source" name="lead_source" value="Web">
 
-      <div class="field">
-        <label for="phone">WhatsApp</label>
-        <input id="phone" maxlength="40" name="phone" size="20" type="tel" required placeholder="(11) 99999-9999">
-      </div>
+        <div class="field">
+          <label for="last_name">Nome completo</label>
+          <input id="last_name" maxlength="80" name="last_name" size="20" type="text" required placeholder="Seu nome">
+        </div>
 
-      <div class="field">
-        <label for="email">E-mail</label>
-        <input id="email" maxlength="80" name="email" size="20" type="email" required placeholder="voce@email.com">
-      </div>
+        <div class="field">
+          <label for="phone">WhatsApp</label>
+          <input id="phone" maxlength="40" name="phone" size="20" type="tel" required placeholder="(11) 99999-9999">
+        </div>
 
-      <div class="field">
-        <label for="00NU600000Uj2Fn">Qual seu principal interesse?</label>
-        <select id="00NU600000Uj2Fn" name="00NU600000Uj2Fn" title="Principal Interesse" required>
-          <option value="">Selecione uma opção</option>
-          <option value="Quero conhecer a Cais Investimentos">Quero conhecer a Cais Investimentos</option>
-          <option value="Carteira de Investimentos">Carteira de Investimentos</option>
-          <option value="Renda Fixa">Renda Fixa</option>
-          <option value="FII">FII</option>
-          <option value="Fundos">Fundos</option>
-          <option value="Previdência">Previdência</option>
-          <option value="Seguro de Vida">Seguro de Vida</option>
-          <option value="Consórcio">Consórcio</option>
-          <option value="Câmbio">Câmbio</option>
-        </select>
-      </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" maxlength="80" name="email" size="20" type="email" required placeholder="voce@email.com">
+        </div>
 
-      <button class="submit-btn" type="submit">Quero falar com a Cais</button>
-    </form>
-  </div>
+        <div class="field">
+          <label for="00NU600000Uj2Fn">Qual seu principal interesse?</label>
+          <select id="00NU600000Uj2Fn" name="00NU600000Uj2Fn" title="Principal Interesse" required>
+            <option value="">Selecione uma opção</option>
+            <option value="Quero conhecer a Cais Investimentos">Quero conhecer a Cais Investimentos</option>
+            <option value="Carteira de Investimentos">Carteira de Investimentos</option>
+            <option value="Renda Fixa">Renda Fixa</option>
+            <option value="FII">FII</option>
+            <option value="Fundos">Fundos</option>
+            <option value="Previdência">Previdência</option>
+            <option value="Seguro de Vida">Seguro de Vida</option>
+            <option value="Consórcio">Consórcio</option>
+            <option value="Câmbio">Câmbio</option>
+          </select>
+        </div>
 
-  <div class="fine-print">
-    Seus dados são usados apenas para que a equipe da Cais Investimentos entre em contato com você. Nada de spam.
+        <button class="submit-btn" type="submit">Quero falar com a Cais</button>
+      </form>
+    </div>
+
+    <div class="fine-print">
+      Seus dados são usados apenas para que a equipe da Cais Investimentos entre em contato com você.
+    </div>
   </div>
 
 </body>
