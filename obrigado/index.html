@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obrigado | Cais Investimentos</title>
+<style>
+  :root{
+    --navy:#0f1b32;
+    --navy-2:#16233f;
+    --gold:#c9a227;
+    --gold-light:#e6c657;
+    --text:#1c2438;
+    --muted:#6b7280;
+    --bg:#f4f5f7;
+    --white:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    min-height:100vh;
+  }
+  .topbar{
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);
+    padding:22px 20px;
+    text-align:center;
+  }
+  .topbar .brand{
+    color:var(--gold-light);
+    font-size:20px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+  }
+  .topbar .brand span{color:#ffffff;font-weight:300;}
+  .wrap{
+    max-width:480px;
+    margin:0 auto;
+    padding:56px 24px;
+    text-align:center;
+  }
+  .check{
+    width:72px;
+    height:72px;
+    margin:0 auto 24px;
+    border-radius:50%;
+    background:var(--gold);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .check svg{width:34px;height:34px;}
+  h1{
+    font-size:24px;
+    color:var(--navy);
+    margin:0 0 14px;
+    line-height:1.35;
+  }
+  p{
+    color:var(--muted);
+    font-size:15px;
+    line-height:1.6;
+    margin:0 0 8px;
+  }
+  .card{
+    background:var(--white);
+    border-radius:16px;
+    padding:32px 24px;
+    box-shadow:0 10px 30px rgba(15,27,50,0.08);
+    margin-top:28px;
+  }
+  .ig-link{
+    display:inline-block;
+    margin-top:20px;
+    padding:13px 22px;
+    background:var(--navy);
+    color:#fff;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:600;
+    font-size:14px;
+  }
+  .ig-link:hover{background:var(--navy-2);}
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="brand">CAIS <span>INVESTIMENTOS</span></div>
+  </div>
+
+  <div class="wrap">
+    <div class="card">
+      <div class="check">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 13l4 4L19 7" stroke="#0f1b32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1>Recebemos seus dados!</h1>
+      <p>Um especialista da Cais Investimentos vai entrar em contato com você em breve pelo WhatsApp.</p>
+      <p>Enquanto isso, continue por perto por lá:</p>
+      <a class="ig-link" href="https://instagram.com/cais.investimentos" target="_blank" rel="noopener">Seguir @cais.investimentos</a>
+    </div>
+  </div>
+
+</body>
+</html>
