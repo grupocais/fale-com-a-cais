@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cais Investimentos | Fale com um especialista</title>
+<style>
+  :root{
+    --navy:#0f1b32;
+    --navy-2:#16233f;
+    --gold:#c9a227;
+    --gold-light:#e6c657;
+    --text:#1c2438;
+    --muted:#6b7280;
+    --bg:#f4f5f7;
+    --white:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+  }
+  .topbar{
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);
+    padding:22px 20px;
+    text-align:center;
+  }
+  .topbar .brand{
+    color:var(--gold-light);
+    font-size:20px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+  }
+  .topbar .brand span{color:#ffffff;font-weight:300;}
+  .hero{
+    max-width:520px;
+    margin:0 auto;
+    padding:32px 20px 8px;
+    text-align:center;
+  }
+  .hero h1{
+    font-size:24px;
+    line-height:1.35;
+    margin:0 0 10px;
+    color:var(--navy);
+  }
+  .hero p{
+    color:var(--muted);
+    font-size:15px;
+    line-height:1.5;
+    margin:0;
+  }
+  .card{
+    max-width:480px;
+    margin:24px auto 48px;
+    background:var(--white);
+    border-radius:16px;
+    padding:28px 24px 32px;
+    box-shadow:0 10px 30px rgba(15,27,50,0.08);
+  }
+  label{
+    display:block;
+    font-size:13px;
+    font-weight:600;
+    color:var(--navy);
+    margin:0 0 6px;
+  }
+  .field{margin-bottom:18px;}
+  input[type="text"],
+  input[type="tel"],
+  input[type="email"],
+  select{
+    width:100%;
+    padding:13px 14px;
+    border:1.5px solid #e2e4e9;
+    border-radius:10px;
+    font-size:15px;
+    color:var(--text);
+    background:#fbfbfc;
+    transition:border-color .15s ease;
+    font-family:inherit;
+  }
+  input:focus, select:focus{
+    outline:none;
+    border-color:var(--gold);
+    background:#fff;
+  }
+  select{
+    appearance:none;
+    -webkit-appearance:none;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='9'><path d='M1 1l6 6 6-6' stroke='%236b7280' stroke-width='2' fill='none' fill-rule='evenodd'/></svg>");
+    background-repeat:no-repeat;
+    background-position:right 14px center;
+    padding-right:36px;
+  }
+  .submit-btn{
+    width:100%;
+    padding:15px;
+    margin-top:6px;
+    background:var(--gold);
+    color:var(--navy);
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:background .15s ease, transform .05s ease;
+  }
+  .submit-btn:hover{background:var(--gold-light);}
+  .submit-btn:active{transform:scale(0.99);}
+  .fine-print{
+    max-width:480px;
+    margin:0 auto 40px;
+    padding:0 24px;
+    text-align:center;
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.6;
+  }
+  .fine-print a{color:var(--navy);}
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="brand">CAIS <span>INVESTIMENTOS</span></div>
+  </div>
+
+  <div class="hero">
+    <h1>Vamos entender melhor o seu momento financeiro</h1>
+    <p>Preencha seus dados abaixo e um especialista da Cais Investimentos entra em contato com você.</p>
+  </div>
+
+  <div class="card">
+    <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Das000006BB37" method="POST">
+
+      <input type="hidden" name="oid" value="00Das000006BB37">
+      <input type="hidden" name="retURL" value="https://grupocais.github.io/fale-com-a-cais/obrigado/">
+      <input type="hidden" id="lead_source" name="lead_source" value="Web">
+
+      <div class="field">
+        <label for="last_name">Nome completo</label>
+        <input id="last_name" maxlength="80" name="last_name" size="20" type="text" required placeholder="Seu nome">
+      </div>
+
+      <div class="field">
+        <label for="phone">WhatsApp</label>
+        <input id="phone" maxlength="40" name="phone" size="20" type="tel" required placeholder="(11) 99999-9999">
+      </div>
+
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input id="email" maxlength="80" name="email" size="20" type="email" required placeholder="voce@email.com">
+      </div>
+
+      <div class="field">
+        <label for="00NU600000Uj2Fn">Qual seu principal interesse?</label>
+        <select id="00NU600000Uj2Fn" name="00NU600000Uj2Fn" title="Principal Interesse" required>
+          <option value="">Selecione uma opção</option>
+          <option value="Quero conhecer a Cais Investimentos">Quero conhecer a Cais Investimentos</option>
+          <option value="Carteira de Investimentos">Carteira de Investimentos</option>
+          <option value="Renda Fixa">Renda Fixa</option>
+          <option value="FII">FII</option>
+          <option value="Fundos">Fundos</option>
+          <option value="Previdência">Previdência</option>
+          <option value="Seguro de Vida">Seguro de Vida</option>
+          <option value="Consórcio">Consórcio</option>
+          <option value="Câmbio">Câmbio</option>
+        </select>
+      </div>
+
+      <button class="submit-btn" type="submit">Quero falar com a Cais</button>
+    </form>
+  </div>
+
+  <div class="fine-print">
+    Seus dados são usados apenas para que a equipe da Cais Investimentos entre em contato com você. Nada de spam.
+  </div>
+
+</body>
+</html>
